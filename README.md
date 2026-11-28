@@ -1,6 +1,7 @@
 <img width="3981" height="1423" alt="image" src="https://github.com/user-attachments/assets/f8eb5af2-6760-4cdb-8aa2-1e15f5bb0c63" />
 
 # Handwiring a TKL Keyboard to replace my old one!
+Ive decided to upgrade my keyboard from an old membrane one to a full mechanical keyboard! Ive been looking for a tenkeyless (without number pad) keyboard and a small display that shows status e.g. if capslock is on. After not finding a cheap option on the market, I decided to build my own fully hand-wired with as much stuff I have already as possible. 
 see project on macondo here   
 (https://macondo.hackclub.com/projects/15845)
 
@@ -71,6 +72,7 @@ Wiring
 | Solder | - | - | - |
 | 3D Printed Plate, Keycaps, Case | - | - | - |
 | Milled Aluminium Case* | - | - | - |
+| TOTAL | - | 95.2 | - |
 
 
 
