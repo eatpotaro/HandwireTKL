@@ -5,6 +5,9 @@ Ive decided to upgrade my keyboard from an old membrane one to a full mechanical
 see project on macondo here   
 (https://macondo.hackclub.com/projects/15845)
 
+# Build demo
+https://www.youtube.com/watch?v=LiMJzrDDUHU
+
 # Features
 Full ISO TKL Layout  
 1 Rotary Encoders    
